@@ -9,6 +9,7 @@ Welcome. This wiki hosts deeper-dive material that doesn't belong in the README:
 - [[Error Handling|Error-Handling]] — every error code, `CryptohopperError.Code` enum, `if case` pattern matching
 - [[Rate Limits|Rate-Limits]] — 429 retry logic, how to disable, custom back-off
 - [[Recipes]] — copyable patterns: backtest polling, TaskGroup fan-out, Code matching, custom URLSession, XCTest mocking
+- [[Comparison]] — same operations side-by-side across all 9 SDKs (Node, Python, Go, Ruby, Rust, PHP, Dart, Swift, CLI)
 
 ## Other resources
 
